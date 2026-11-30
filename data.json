@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-11-30T03:50:07.542140+00:00",
-  "edition": "Morning edition",
+  "updated_at": "2026-11-30T23:59:00.835006+00:00",
+  "edition": "Evening edition",
   "total": 52,
   "sources": 13,
   "industries": [
     {
       "name": "Fashion",
-      "count": 46
+      "count": 45
     },
     {
       "name": "Regulation",
-      "count": 6
+      "count": 7
     }
   ],
   "regions": [
@@ -18,6 +18,16 @@
       "name": "Global",
       "count": 45,
       "articles": [
+        {
+          "title": "Op-Ed: Why Thread-Level Traceability is the Missing Link in Textile EPR Compliance",
+          "source": "WWD",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLS1lYTRRZHZhVkhCR01NdDNfUlJOdkdhczR2cFFOMGJIZTVRQnBxUWFXV0Y3R0FKVDJsMVJvb0tacUY1cWNUZnVKUm9YWlhKN1U2a3EtSi01ZzM5WTJHdDc1YnlCQzFiSmhmNk1COEE4b0JlV0JUeFRodVZBTy14SklGWlh4QVJwY1k4Q010WHFTY1JDeEdXRHhCUjNfUUxCblItU1pyUHB6a0ZIcVlvOWVoQ2VLTGFlQXljS0FkSEU3Wm9XUGQwSUxHWnpTUkh2ajlBSDR4WmFqLUh1cDFGYUkzWlpGZTA3R0F0Rk5pWQ?oc=5",
+          "published": "2026-11-30T15:16:54+00:00",
+          "image": "",
+          "snippet": "",
+          "region": "Global",
+          "industry": "Regulation"
+        },
         {
           "title": "DITF opens textile recycling centre",
           "source": "Ecotextile News",
@@ -453,16 +463,6 @@
           "source": "Ecotextile News",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUnlFNi0xMmI0MlE2U1hTdUx2Q0tHcHlOYnhERUNkWlBlZjNBSFdJcnRsek95NE9kOFl4V1ZWQm54aVFlcVN5bk8tWFhfOFJyNUp2dmh1bEROZkVTT0lVRHNOdjZiNHl6WmY3d3JXOER2TXNQVE5qcllWS2xOR3FHMmh3ZUhkbHVxcXpUdTFTd3I0dF9kSmx6Y2tJWXlyYkRRV0JwcXU0MDB1eG1l?oc=5",
           "published": "2026-10-27T10:43:54+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "Global",
-          "industry": "Fashion"
-        },
-        {
-          "title": "Recover launches recycled cotton brand campaign",
-          "source": "Ecotextile News",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSkFFVF9ialBVWGZYclZMTWpOQ0I2Xy1QVHpSYVdtSkQydVZQN2RjY2lRRVhwOFlxWmJuMF9INGtjUHMxVXNzTE5UTmx3VzlWNVZURER1NGNzQUQ1MEpLMjJhRHVVTWRpeHpxZ19RZ1k5djBJZHVrNFhVT3ltYjl4MHZIdGswM203d092UFBaTjNrMG1nLXZreEJzMFRtQ0MxbDhnelNTWmdIQTJPUTBCcHNXdDBLTXhMeURxcg?oc=5",
-          "published": "2026-10-27T10:13:24+00:00",
           "image": "",
           "snippet": "",
           "region": "Global",
