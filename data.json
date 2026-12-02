@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-02T08:39:27.244279+00:00",
-  "edition": "Morning edition",
+  "updated_at": "2026-12-02T17:56:01.658082+00:00",
+  "edition": "Evening edition",
   "total": 51,
   "sources": 12,
   "industries": [
     {
       "name": "Fashion",
-      "count": 44
+      "count": 43
     },
     {
       "name": "Regulation",
-      "count": 7
+      "count": 8
     }
   ],
   "regions": [
@@ -18,6 +18,46 @@
       "name": "Global",
       "count": 45,
       "articles": [
+        {
+          "title": "MEP urges action on fashion overproduction",
+          "source": "Ecotextile News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdzEtUExBNnpCdzNxT2JfTXI4Y3QzeXVtSTIwWWZ0RVBfaF9UYUlUVEt6a2JLLXMwa0tScUNYM0ZvZHB6YTliTnl0dkZ3eVczY0dTbU1kclpJY3FuOVpGY0dpTlNwalUwWk1GLWZBTS1xMjNreGQyalRoX1VldEJJSUtYVUU4SDFmOUpFVmlPVUJ1WUtXbjV0Z1RuSTNhckpVOFQ0?oc=5",
+          "published": "2026-12-02T12:11:43+00:00",
+          "image": "",
+          "snippet": "",
+          "region": "Global",
+          "industry": "Fashion"
+        },
+        {
+          "title": "Are EU certification rules reducing organic cotton supply?",
+          "source": "Ecotextile News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT0JvaEswTEk4a0RhdkJNX3lMb3dFalRMbnllYUdpcjFIdXpWUURCUzVoOWFxaWVYM2k2cFdKN0dTRHJ0MUJ5NEVwYUpIWEh2V1JZZ3hwbmtDaDlnZTRWckNrZ2FfMHZjSlJyZmYtSjV5dk81YklIaXRwbzRSZElVQU1rQWxLWW12RWJoWDIxSDFXTFNiUTdkUmZ4Q2hDZTU2ZUh3ZGZWcXhpaTJsdWgwQ01XYw?oc=5",
+          "published": "2026-12-02T12:02:10+00:00",
+          "image": "",
+          "snippet": "",
+          "region": "Global",
+          "industry": "Fashion"
+        },
+        {
+          "title": "Fashion brands report discarding 1,480 tonnes of unsold products under ESPR",
+          "source": "Just Style",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQzctYnRuUkc4RzYxSWdEMlhDVzJnVXJJbXEwQ0V6T2JxOFQ4Tzh3M0RIbW9SNzZNcG83aEQxemd3bEdSM18zWGoyMDZwTEhBM3IwR1VoNWsxd0lwRHcxYXdYT1F3MzI0SzFfcjlNcmU2QW9IdHktdF9LNXlHN0dkRXNTc2psc0RhaWpndmwwMUc5VF8tQnVEZXZwV2pOeDdub0tyZndOYjh5MlRyQzNONQ?oc=5",
+          "published": "2026-12-02T11:25:23+00:00",
+          "image": "",
+          "snippet": "",
+          "region": "Global",
+          "industry": "Regulation"
+        },
+        {
+          "title": "More sustainable fashion brand offers this December 2026",
+          "source": "Good On You",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ONHRRZ0RqSUlnd0p6d0t1cThGUnJ1M19Vb1R6eWJKOVR0TGlPQ080M1Yybld4RmtZS1V6N0RoNkZmSVFNS2JEdFN3MktYdHBO?oc=5",
+          "published": "2026-12-02T09:50:08+00:00",
+          "image": "",
+          "snippet": "",
+          "region": "Global",
+          "industry": "Fashion"
+        },
         {
           "title": "Primark Makes Progress on Circular Fashion Goals",
           "source": "WWD",
@@ -53,6 +93,16 @@
           "source": "WWD",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLS1lYTRRZHZhVkhCR01NdDNfUlJOdkdhczR2cFFOMGJIZTVRQnBxUWFXV0Y3R0FKVDJsMVJvb0tacUY1cWNUZnVKUm9YWlhKN1U2a3EtSi01ZzM5WTJHdDc1YnlCQzFiSmhmNk1COEE4b0JlV0JUeFRodVZBTy14SklGWlh4QVJwY1k4Q010WHFTY1JDeEdXRHhCUjNfUUxCblItU1pyUHB6a0ZIcVlvOWVoQ2VLTGFlQXljS0FkSEU3Wm9XUGQwSUxHWnpTUkh2ajlBSDR4WmFqLUh1cDFGYUkzWlpGZTA3R0F0Rk5pWQ?oc=5",
           "published": "2026-11-30T15:16:54+00:00",
+          "image": "",
+          "snippet": "",
+          "region": "Global",
+          "industry": "Regulation"
+        },
+        {
+          "title": "Euratex urges flexible EU ecodesign rules",
+          "source": "Ecotextile News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSE9Lbkhrcmdtb1h1cW4zLXdEaFJtRHdSTVdyTTdTWUQxbDltUl9WdnpHX1k3NGRhb3B5TWN0YkEyZ2dXalZiN0RTWWtNazljQW9wbG53c1FKVnM0NVU1dnl3Uzc0b2pLYzRGcld3Zm5FbElZUkNWTzRDcHBtLUNJNGtlRzRHSDVLRzBTV0N5ZzRHa09YT08tOGhocGN5azI0a3c?oc=5",
+          "published": "2026-11-30T15:15:21+00:00",
           "image": "",
           "snippet": "",
           "region": "Global",
@@ -413,56 +463,6 @@
           "source": "WWD",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWNTcjdGeTR0RTd3R2tyNUlYb21CbUowc01FOGt2NGk1bE5pZGZKakZuTmxMMWhhN2FHbDFLQklMNHRHcGFiUkIxN3h5YzlzOEhBXzc1UUJFZmZ0SlkwcVpGSmJ4WTdSX2FGVUNabEE2N0hCYVpyMDgzODV2SW4wTFE2RC1LTkpvTkNCS01vY2w4cVEtUU56OTdnT0k2SFRvUC1pYjBB?oc=5",
           "published": "2026-11-02T19:38:25+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "Global",
-          "industry": "Fashion"
-        },
-        {
-          "title": "11 things to know in sustainable fashion and beauty this November",
-          "source": "Good On You",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wdzJvVWo2dVpoVmFvb08tTFA4UzJ2OWVIdmVYN0x0eGVYRjY2VDF2WV9abFpYVDZLNUxMX1QyRkdxRlhPTU5HMzVYOHZqbFZ2aFFILVdMWDlsZTNNTDRLQWRDUGtOUzdYZndoYTF5Z0p1RTFaNHVpWEdCdEo?oc=5",
-          "published": "2026-11-02T12:29:17+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "Global",
-          "industry": "Fashion"
-        },
-        {
-          "title": "More sustainable fashion brand offers this November 2026",
-          "source": "Good On You",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ONHRRZ0RqSUlnd0p6d0t1cThGUnJ1M19Vb1R6eWJKOVR0TGlPQ080M1Yybld4RmtZS1V6N0RoNkZmSVFNS2JEdFN3MktYdHBO?oc=5",
-          "published": "2026-11-01T07:00:00+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "Global",
-          "industry": "Fashion"
-        },
-        {
-          "title": "ZDHC tightens MRSL chemical limits",
-          "source": "Ecotextile News",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU0JnQWQyTTNycmFjbE4ySkw5bkpSaUNjVlFTUi1KMEhQZUpMd3VPUEcxa0tDV0picVFYZWFNMk56cEpjNWFITU85akJoVkt1VEVFbHhBNkVkeUlxSXhMcTdtVEZBSzFRSlZ6bG5GQUVkTDJ2VlZURktRWnVTc2dHa2NzRHVWQzRKcGtHMlA0eEEwYlRLNFJRbU9VZUQ?oc=5",
-          "published": "2026-10-30T14:14:42+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "Global",
-          "industry": "Regulation"
-        },
-        {
-          "title": "German Red Cross shuts clothing banks amid textile recycling crisis",
-          "source": "Apparel Insider",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ1hCb3VJT0tEcHZ6OVVuMXVTaXlWTkZMTl9zdTBodG10MVgxeDBjV1hxdVlRLU1iYkJuM2hvRDJFa25raWZlQUgzWGdfRldxQy0tUlRfc3Mya0dVUm5reDllb1hVb242US00TGdEQUxpMVFsVHFDRkh0LTJXdkJzUHZUazNwMkJ1cHFpSjJMZ1dLTlczVjgtSXUyTGM1YldqNmc?oc=5",
-          "published": "2026-10-29T10:29:55+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "Global",
-          "industry": "Fashion"
-        },
-        {
-          "title": "Researchers track destination of Nordic textile waste",
-          "source": "Apparel Insider",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdm1uV1NXYXVIS0JXYXItT2NjVkUyLWhNQnVwS3YxMUtUaks4SF9IVm9tRjdXbGJneE9fSW0wMkJmNmpDUFFsb1ZFRnNYOEJkeTFRRElwc2ZmY2hGLU44dzFwaTA0Um5Qdkd6cXFrdnZ1WG9EU1RzV3dMc3U2UW02VTd3dy1mUzIyWHc?oc=5",
-          "published": "2026-10-28T11:28:27+00:00",
           "image": "",
           "snippet": "",
           "region": "Global",
