@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-03T13:13:08.244493+00:00",
-  "edition": "Morning edition",
+  "updated_at": "2026-12-03T21:54:15.694052+00:00",
+  "edition": "Evening edition",
   "total": 51,
   "sources": 12,
   "industries": [
     {
       "name": "Fashion",
-      "count": 43
+      "count": 44
     },
     {
       "name": "Regulation",
-      "count": 8
+      "count": 7
     }
   ],
   "regions": [
@@ -18,6 +18,26 @@
       "name": "Global",
       "count": 45,
       "articles": [
+        {
+          "title": "North Carolina Organizations Partner to Advance Textile Recycling",
+          "source": "WWD",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRk5oZDlVMGlFc0ljZ1ZtMm01Y0VYeFBPenFUYURqc2E2SFBKRUhHQnUybDMwcGZnYlN6S0Z0NzJuSFdoem4xR0tEeDNjQmZvS3l2Q1UyS2xlTnhxMHp3Yldud3cxUk1tT2FNVFM0Yk1nNmsxQVlmcmxnS2NJenpqVW4ycTZMTXVHd3piZ0pEQUR3RTZzcV9yQ0NQYy04SmN1SHd6b0dIMGJQUHJDeWhGbXkzbw?oc=5",
+          "published": "2026-12-03T16:07:14+00:00",
+          "image": "",
+          "snippet": "",
+          "region": "Global",
+          "industry": "Fashion"
+        },
+        {
+          "title": "Recover and Cepovett partner on recycled cotton",
+          "source": "Ecotextile News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMUN5MEM4eFk0X2ZDSmg0VTVjay1Dd1FwMGNuOFBwQ3N4QnB4cXF5UTFhZG5IMnJHNWpyR1NVUXBBejZTTXVVUkE5cHMwcjJGalA5WjNLU1Jfa1NSYmdWcFZ1V3h2ZkRxZnlraTFvVGRLSmpuR01VYk1PUXQwXzd3MTVxZmpPdVhJSy1NWFZqTzJhTkxjVzJPdFg1NA?oc=5",
+          "published": "2026-12-03T11:20:47+00:00",
+          "image": "",
+          "snippet": "",
+          "region": "Global",
+          "industry": "Fashion"
+        },
         {
           "title": "MEP urges action on fashion overproduction",
           "source": "Ecotextile News",
@@ -443,26 +463,6 @@
           "source": "Textile Exchange",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR0dpam9YTEIwdUliZG92TkVKVm1hMDZlN0JtOXNYUUVtT0xzR1NrWkg4TWZjaDJlZlB3cVZVb3lKTHhmQVR1M2NpTE9GN3o2ME5ZMmdnRGlpVmhfQjRmZklHWnphUW1LU2pndzJBSkhjeDJDYXBxSWNPNnk5Yld0NTdOeGloUlFNU1QxeEZhMkdDMmdMX3pyWkp1Wkt4VGVQZnlSb0J2aw?oc=5",
           "published": "2026-11-03T08:08:38+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "Global",
-          "industry": "Fashion"
-        },
-        {
-          "title": "ZDHC Updates Restricted Substances Guidelines",
-          "source": "WWD",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaDNXRks0OHVxdVhfQzNWemVoRGxKT25NOTl6cEtUMUs0dUNlSHF5ZjBKZVpmZ2J2RFVOclhTbmNneFlkZ3lTRXBfTUxEM1IwSDZtNElNeWRfUGpGd0F5SUNDcjh4Vm54bjdSVnpxMk01R09aWUNDM1JCTTlUS3BScTA3a3p3MjJBVW9RTEpHR2U1cjVTMHZFU2g4bFlsaDhhUkhHSVdBUmZiNlgxLU0yMVZYa19PZw?oc=5",
-          "published": "2026-11-03T00:56:34+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "Global",
-          "industry": "Regulation"
-        },
-        {
-          "title": "With Lab-Grown Leather Fit for ‘Kings,’ Qorium Rebrands as Reyva",
-          "source": "WWD",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWNTcjdGeTR0RTd3R2tyNUlYb21CbUowc01FOGt2NGk1bE5pZGZKakZuTmxMMWhhN2FHbDFLQklMNHRHcGFiUkIxN3h5YzlzOEhBXzc1UUJFZmZ0SlkwcVpGSmJ4WTdSX2FGVUNabEE2N0hCYVpyMDgzODV2SW4wTFE2RC1LTkpvTkNCS01vY2w4cVEtUU56OTdnT0k2SFRvUC1pYjBB?oc=5",
-          "published": "2026-11-02T19:38:25+00:00",
           "image": "",
           "snippet": "",
           "region": "Global",
