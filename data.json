@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-03T21:54:15.694052+00:00",
-  "edition": "Evening edition",
+  "updated_at": "2026-12-04T11:21:22.521670+00:00",
+  "edition": "Morning edition",
   "total": 51,
-  "sources": 12,
+  "sources": 11,
   "industries": [
     {
       "name": "Fashion",
-      "count": 44
+      "count": 43
     },
     {
       "name": "Regulation",
-      "count": 7
+      "count": 8
     }
   ],
   "regions": [
@@ -37,6 +37,16 @@
           "snippet": "",
           "region": "Global",
           "industry": "Fashion"
+        },
+        {
+          "title": "Why Connectivity Is Critical to Greater Textile Supply Chain Transparency",
+          "source": "WWD",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ1JTbzRPTGV0WmlyQTZhbS16VTgzN3VXeEMyV0RkdWVPZy14OTR3VjRNT1J1dXg4bXpuTHloVjFVaEhnQzRjbHRFcVJWTXBsNDdaTFlsdlRYSjFWNGg3N1paVkc2MFpkUnl0ZUhLd0tNWW9Fdk93djBhVENyeGhwWVJBendYeWVGbXA3dEhMR2FfLS1JYl9ORVFxZi1IY3IzUDZUdnNMU2l2YUVrZGhmdDZMN2VWbk9jY3c?oc=5",
+          "published": "2026-12-02T13:00:47+00:00",
+          "image": "",
+          "snippet": "",
+          "region": "Global",
+          "industry": "Regulation"
         },
         {
           "title": "MEP urges action on fashion overproduction",
@@ -453,16 +463,6 @@
           "source": "Ecotextile News",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQWFuaW9IVzEzMnh0UmhVWUtpUVdOUUxxZHZYSHp0Wm1VdU5mc2JOSjFDM09HOExRTjcyMnU1Zm51ZnAxWDJyVnRudGtYWGxmdjlGcFFzbEFDUHFSR1dJN2NIYjRwRkQ2ZGpCWHZiWUNtbDl5dXdKWU5Bc2hoeVR3SGlYMTBEMUZ3eE1vTWxqMzZ0Qi1NQjgxa2pWMG9VRWpid2dPN0JyaDhwa0Vqcko5WDhURnNpeWZrZ3dz?oc=5",
           "published": "2026-11-03T11:09:14+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "Global",
-          "industry": "Fashion"
-        },
-        {
-          "title": "How Reju Plans to Tackle the Growing Problem of Post-Consumer Textile Waste",
-          "source": "Textile Exchange",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR0dpam9YTEIwdUliZG92TkVKVm1hMDZlN0JtOXNYUUVtT0xzR1NrWkg4TWZjaDJlZlB3cVZVb3lKTHhmQVR1M2NpTE9GN3o2ME5ZMmdnRGlpVmhfQjRmZklHWnphUW1LU2pndzJBSkhjeDJDYXBxSWNPNnk5Yld0NTdOeGloUlFNU1QxeEZhMkdDMmdMX3pyWkp1Wkt4VGVQZnlSb0J2aw?oc=5",
-          "published": "2026-11-03T08:08:38+00:00",
           "image": "",
           "snippet": "",
           "region": "Global",
