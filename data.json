@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-11T11:51:28.699602+00:00",
+  "updated_at": "2026-12-12T04:02:33.634179+00:00",
   "edition": "Morning edition",
   "total": 51,
-  "sources": 11,
+  "sources": 12,
   "industries": [
     {
       "name": "Fashion",
@@ -19,10 +19,30 @@
       "count": 45,
       "articles": [
         {
+          "title": "Read Closing the Loop: Our Newspaper Dedicated to Textile-to-Textile Recycling",
+          "source": "Textile Exchange",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qdUloX0piWmZYTmZkNWUtNV9rS3hLTUpVRFhnbjUtSEhnaFU1bVdOU1o2dDJORS12X3lkQWFlOTY5UDRDdHJSRnkwdGhPTmtmRkhMYWNkZzRkYW14NWVERHRTVE1qSUJlOUtRWmNSZ1lubWRzQlYwWDhfTzB6QQ?oc=5",
+          "published": "2026-12-11T20:18:27+00:00",
+          "image": "",
+          "snippet": "",
+          "region": "Global",
+          "industry": "Fashion"
+        },
+        {
           "title": "Pilots expose Germany’s textile recycling gap",
           "source": "Ecotextile News",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUF3TThOY3prUU45eVBDbTVscWdnTENvbXl2ZldOMnhKVVFGcTZ2WDRoOU9yYXBuOHo0cmRuZ29pUGRPOU1lZkpWd2l0Z3ZfcGhYQzR3MmVwemI1d2FaMnpCRkNpZUtmbGRodzlDSnU2eS1YaEltM0FVLVU3MWxGemQ2UEZ4VFFFWmdIVDhDUDVOTEJ5cXV0MzhNSDlaSmdzd2U2eDY0OA?oc=5",
           "published": "2026-12-11T11:20:49+00:00",
+          "image": "",
+          "snippet": "",
+          "region": "Global",
+          "industry": "Fashion"
+        },
+        {
+          "title": "Sixone Secures Funding to Scale Blended Textile Recycling",
+          "source": "WWD",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeV9GQWc2a2dHR2ctbXg5SEtDRHNiajFEaDlpeU14em5FdkwyT3EySzFoVkl3NmIySzJPVWFtaUpiMk5YX3ZqVmxWWktYSGpxTHZwTnFDUHBETGJFbFhibXVIV1ZHX0JncmFlRHJIOWRqUFQzbjB5Z1BXMWM2Nmw2a1lobV8ya25Fdmg4dWtKSk1aZk1oWU9PNGpyaFNBbUU0VVJ2TVM2ZUJ0WERlVlNCS3VR?oc=5",
+          "published": "2026-12-10T22:05:15+00:00",
           "image": "",
           "snippet": "",
           "region": "Global",
@@ -443,26 +463,6 @@
           "source": "Just Style",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzc0lvdnhseHUxWWhtenFyVnNKcGNlTXVrVkdYU1h6dDlWdzJsdkIwZDZnM2puWXZUa1ZPTkNBX1gxOWpfNTFKWTY4T29OZXN1cVFIaHV2WTFybEFHNXdob3Vpcnh2NktZVTdHTmFrUQ?oc=5",
           "published": "2026-11-05T14:53:13+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "Global",
-          "industry": "Fashion"
-        },
-        {
-          "title": "How ‘The Circuit’ hopes to scale textile-to-textile recycling",
-          "source": "Just Style",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR2FMb2k4Z2NTVmI1OUl4bXZCeXM4NUVhYlZRQk5NSk9QVGZzMHM5c2s2WW5PU1U0clNrTDhOUU1KYTVTbG9aME12WFVaYkptd0h3WDdwQ04xQndSMHY0Z3ZlRFJSY0JnNWJZeFRwUHBrMjZjTnRtTnRubGtmdy03ekxnb0tJekdmeEZlZGhaWV9XOXNJbUpWRWV5OGo?oc=5",
-          "published": "2026-11-04T20:30:08+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "Global",
-          "industry": "Fashion"
-        },
-        {
-          "title": "Reju expands mill network for recycled polyester fabrics",
-          "source": "Apparel Insider",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORFNsQ3lQSm9SdWVQRHgxRDl4NUhWUnAyeEpjLXYyZWl5N21JUTcxekdNVmQzN3hvaG5oZndyTU5LRVNSbGV3czRwY2d6NnN3VE1xZDk2VmQtOEpSWE1wSEF6aVJtM2dCX05scmY4SG5vZHpERUt3OEpoU3NhTjVHTkJBOFBKWHZpdDdvcQ?oc=5",
-          "published": "2026-11-04T11:46:59+00:00",
           "image": "",
           "snippet": "",
           "region": "Global",
