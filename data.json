@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-13T09:51:01.139653+00:00",
+  "updated_at": "2026-12-14T02:24:08.768770+00:00",
   "edition": "Morning edition",
-  "total": 51,
-  "sources": 12,
+  "total": 50,
+  "sources": 11,
   "industries": [
     {
       "name": "Fashion",
-      "count": 43
+      "count": 42
     },
     {
       "name": "Regulation",
@@ -472,7 +472,7 @@
     },
     {
       "name": "NAM",
-      "count": 3,
+      "count": 2,
       "articles": [
         {
           "title": "North Carolina regional partners to build textile-to-textile recycling ecosystem",
@@ -489,16 +489,6 @@
           "source": "fashionunited.uk",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObTh2NEhGNmNFeVQ1YUJ5T3Z2YmQ3bHA3dlVlMzdxRTE0dUZ1QlR0VlpoMVlxZ1lYc3JtakdseWNIbFMyaGJyaHpBc2poejE0REJVQ1IyY2gzQkVxRTZkcS0walYwZ3Z0Q3ZrTkM3R183NkwxMDM3ZkdfanNBVU9BYVRrNGhIUmtRVnRNd0xMUGluSDFPVFhOanpQYXJFa2JLZUpSQ1FUeHdFeGdrVW5BdGZURXV5dXQ0MUxB?oc=5",
           "published": "2026-10-02T07:05:35+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "NAM",
-          "industry": "Fashion"
-        },
-        {
-          "title": "Hemp and textile recycling: Dell’Orco e Villani in the circular supply chain",
-          "source": "Lampoon Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYlVPRjBtLVhLWWtmNmNlSllLLURDYzJVMUF5YmtlbllTR29Yb09VYUU4Tk9pbDhWRF9BbzBIRzdUTE5HVFFVYXVhZWJ0UWFqU1dGaGgxZ25UcjQ5X1FCMlNKdHFhYzROdllHWXNLOWhMMUltdzlQX0h3LUVicDk4Vnp4dlFnMnJNWHlWcU9ySkxHVDduYm1McjItVXM3eENhRGc?oc=5",
-          "published": "2026-09-14T15:51:14+00:00",
           "image": "",
           "snippet": "",
           "region": "NAM",
