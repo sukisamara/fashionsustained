@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-16T10:00:26.726713+00:00",
-  "edition": "Morning edition",
+  "updated_at": "2026-12-16T20:13:10.945164+00:00",
+  "edition": "Evening edition",
   "total": 49,
   "sources": 11,
   "industries": [
     {
       "name": "Fashion",
-      "count": 41
+      "count": 42
     },
     {
       "name": "Regulation",
-      "count": 8
+      "count": 7
     }
   ],
   "regions": [
@@ -18,6 +18,16 @@
       "name": "Global",
       "count": 45,
       "articles": [
+        {
+          "title": "On backs textile-to-textile recycling push",
+          "source": "Ecotextile News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaVhrTTJlVUoyeWhxQzJkVU1GTkJZWTdyNDE2ZVROY2NSZG1EQ1pXeXo4cVRjaFVsc2V1M1pTSmgxeGg0X1EtSExtQnYzYno0NF9uTVdlcHlmLVYwUGVsN0syQndvSGRfSTV5Y3JXeVNBcGp3VndMemNBbzdKa0lyaW9sZUJJNzJPVlZKdDRGSll2bF9MWU4xTjRxSktnbTR0V1RJ?oc=5",
+          "published": "2026-12-16T13:28:50+00:00",
+          "image": "",
+          "snippet": "",
+          "region": "Global",
+          "industry": "Fashion"
+        },
         {
           "title": "Fashion’s Textile Waste Obligations are Multiplying. So Are the Rules.",
           "source": "WWD",
@@ -453,16 +463,6 @@
           "source": "WWD",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOXpoMkMwT1lua0tKTExUS2FRZTRhdVFRY2pOdEpVbXcxUkR0ckxKR2lyZnBkLVc0SVJ3QnlyelFaTFUyb21seVpwSk9kQ2JCTW1RWG5qdTF1b0pzblo3NGpNU2dTejYzWEtfb0hydzFHY2o4QUw4bVd3Skw2R3MtZjRJdVN4alZ4MFFMa3ZodTJOS216WWg5VXpmRmQ1MW1LNFA4dmo5VHVzSXRh?oc=5",
           "published": "2026-11-07T02:28:09+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "Global",
-          "industry": "Regulation"
-        },
-        {
-          "title": "ZDHC summit: data holds back circularity",
-          "source": "Ecotextile News",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa2FMVHBYanlCRm50LXY0OVhYTkR2ZXptS2xOWWZYem04RDNlLXBFVE9FUWtURnRkeHowN05ac1hZUTMwa2QwMFhuMk5MS2NKcUkyRmdidVluWkduTmtTbjhjVjRSaEZVWU1PWE44RWM0WHhyMmNRVjNENE5ja2VOa3M0NzNUQmtNaUVqNW1oYUdMbGdkMHQ0WURHRWwxbldoT2M4?oc=5",
-          "published": "2026-11-05T15:08:22+00:00",
           "image": "",
           "snippet": "",
           "region": "Global",
