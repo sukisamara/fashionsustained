@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T16:18:29.676690+00:00",
-  "edition": "Evening edition",
+  "updated_at": "2026-12-16T04:59:41.408990+00:00",
+  "edition": "Morning edition",
   "total": 49,
   "sources": 11,
   "industries": [
@@ -18,6 +18,16 @@
       "name": "Global",
       "count": 45,
       "articles": [
+        {
+          "title": "Fashion’s Textile Waste Obligations are Multiplying. So Are the Rules.",
+          "source": "WWD",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPamtocjBNRzdLbHV1TEd3MWEyTWl3MHdyU0pNc1VObEEtQVBQelhKNk1LNGFTRXVyYlV4d3NQVzZqNHd3YVJ6T24tSzRiX2JnN3VHbmd1dUpPaXpKOVhQR3ZoZjgyMm05aVB6YkZMamllTXJFbG5Tb1JzbmpIXzNCWjRBdXpfMTZMUnVjWjBySUtNRHdqdUEyMzRaTU0wZzV6Uk5qbF9MaERGYVdnY053?oc=5",
+          "published": "2026-12-15T21:20:43+00:00",
+          "image": "",
+          "snippet": "",
+          "region": "Global",
+          "industry": "Fashion"
+        },
         {
           "title": "Read Closing the Loop: Our Newspaper Dedicated to Textile-to-Textile Recycling",
           "source": "Textile Exchange",
@@ -457,16 +467,6 @@
           "snippet": "",
           "region": "Global",
           "industry": "Regulation"
-        },
-        {
-          "title": "Deakin University, Salvos Stores team up to turn textile waste into new clothes",
-          "source": "Just Style",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzc0lvdnhseHUxWWhtenFyVnNKcGNlTXVrVkdYU1h6dDlWdzJsdkIwZDZnM2puWXZUa1ZPTkNBX1gxOWpfNTFKWTY4T29OZXN1cVFIaHV2WTFybEFHNXdob3Vpcnh2NktZVTdHTmFrUQ?oc=5",
-          "published": "2026-11-05T14:53:13+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "Global",
-          "industry": "Fashion"
         }
       ]
     },
