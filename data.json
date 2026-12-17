@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-17T02:55:25.035336+00:00",
-  "edition": "Morning edition",
+  "updated_at": "2026-12-17T17:09:41.019467+00:00",
+  "edition": "Evening edition",
   "total": 49,
   "sources": 11,
   "industries": [
     {
       "name": "Fashion",
-      "count": 42
+      "count": 43
     },
     {
       "name": "Regulation",
-      "count": 7
+      "count": 6
     }
   ],
   "regions": [
@@ -18,6 +18,16 @@
       "name": "Global",
       "count": 45,
       "articles": [
+        {
+          "title": "EU names approved textile waste importers",
+          "source": "Ecotextile News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTzJrOXllSHdMdkVHT2FKU3FQTUxScThJYlVwSGt0QjJCUm1jZWpDNEF6bFVtN0gwZXJ0WHJkbUpVRVJPT0hqLTNJd1A1ZTZ3TDJLbV9RZ0JVYWFEYXhtdjlOaXNfMGRFbzFsUTNHTFdUMlFaOEFDMGlNSmRwazB6aWJTWkNUeWlCNlllUEdESUtINUk?oc=5",
+          "published": "2026-12-17T13:19:37+00:00",
+          "image": "",
+          "snippet": "",
+          "region": "Global",
+          "industry": "Fashion"
+        },
         {
           "title": "On backs textile-to-textile recycling push",
           "source": "Ecotextile News",
@@ -457,16 +467,6 @@
           "snippet": "",
           "region": "Global",
           "industry": "Fashion"
-        },
-        {
-          "title": "EU Pulls Plug on Green Claims Directive",
-          "source": "WWD",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOXpoMkMwT1lua0tKTExUS2FRZTRhdVFRY2pOdEpVbXcxUkR0ckxKR2lyZnBkLVc0SVJ3QnlyelFaTFUyb21seVpwSk9kQ2JCTW1RWG5qdTF1b0pzblo3NGpNU2dTejYzWEtfb0hydzFHY2o4QUw4bVd3Skw2R3MtZjRJdVN4alZ4MFFMa3ZodTJOS216WWg5VXpmRmQ1MW1LNFA4dmo5VHVzSXRh?oc=5",
-          "published": "2026-11-07T02:28:09+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "Global",
-          "industry": "Regulation"
         }
       ]
     },
