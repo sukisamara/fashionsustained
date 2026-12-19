@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T01:46:31.632494+00:00",
-  "edition": "Morning edition",
+  "updated_at": "2026-12-19T15:46:11.298474+00:00",
+  "edition": "Evening edition",
   "total": 49,
-  "sources": 11,
+  "sources": 12,
   "industries": [
     {
       "name": "Fashion",
@@ -103,6 +103,16 @@
           "source": "WWD",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaURSbFF2Z2lSNDh2eUgwVHpCQTJpN25UMWlzZmZhT1JESWFCcENVZmEtQWdMbXl2cGlzb3hiTUpuMXVRYmltR0x0dHltR0JTb3V6dk5QV2dSZHNkb0JxLXVkSVFHOElvSDkzTU9qb3hEQmtxU2lKT0JyRHJleTdMYWloMXJhd3pYUUlLMUE5TnN1T3VWdlNBNmhWZWJjSU0?oc=5",
           "published": "2026-12-09T21:11:23+00:00",
+          "image": "",
+          "snippet": "",
+          "region": "Global",
+          "industry": "Fashion"
+        },
+        {
+          "title": "FASHION SUSTAINABILITY REPORT 2021",
+          "source": "Fashion Revolution",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaTFLLTk1SmgyQlowRjJ3MjNELUpvYzZXRDR3RDBnd2lOY05wR3hwNThNa2M4ZzRBQmd3ZTlQMlVXcDQyLVJucUZMQmY0ZlFGaHdsLTFQMjVodHJhc2lQMHdtQWVVZkZQYkdYQ29UdEw3YVRNMGFDZmlSc2lpdnVScmNOUWFTWE9VdDlaWHQ2OXZIcDRvV3o3bTdRcndqbWFR?oc=5",
+          "published": "2026-12-06T12:17:47+00:00",
           "image": "",
           "snippet": "",
           "region": "Global",
@@ -453,16 +463,6 @@
           "source": "Ecotextile News",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT0JjUGpiMkVOSTlMMDVqcHBiQkZjU0steDl6cTl5NGl1SHNtRnZYWF8yNVBGSXdhaGlFdm1jM2NzVnNDd0p2OFA5YXcwN0tBalo3bUR5SUVpaHRSY3lWbEJ6Qm9zZ2FMMnFMT0h4Y3VzcXZBbVV6SDhTSDh4R29xRWptSWtvR0YydHQ0bVZwTFJDSWtDRDhOSVgtc1ZjUVU1ckZnV1IteGI1WFZwaUpnWFdyQmhxWGJINnY0?oc=5",
           "published": "2026-11-09T15:59:01+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "Global",
-          "industry": "Fashion"
-        },
-        {
-          "title": "Workers lose limbs at textile recycling hub",
-          "source": "Ecotextile News",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLWRCVW9VSzB6c1VvemE0UnNYWVMyTk8wMG9mS0RDU25ueG5MV2xUdDZkOW1EY1hhdmItU0tVbnloNkpQeEtGanlkdEo2UHhsUFpBMTBiNUZWaC1FT2J5ZUN5WTZScG5XOExUZ0NSWW84ZS1rRzd3b3FXUzJhSzZLM2lUT0d3NGxvQ1o2N2JYalhlRTU1VkRBdGJ5dERJbnRlZXVKM2YtdjVkeTJERHY3LXl5RVFMNGs?oc=5",
-          "published": "2026-11-09T13:43:04+00:00",
           "image": "",
           "snippet": "",
           "region": "Global",
