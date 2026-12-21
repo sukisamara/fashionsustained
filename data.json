@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-21T01:40:38.510143+00:00",
-  "edition": "Morning edition",
+  "updated_at": "2026-12-21T20:08:56.070901+00:00",
+  "edition": "Evening edition",
   "total": 49,
   "sources": 12,
   "industries": [
     {
       "name": "Fashion",
-      "count": 43
+      "count": 44
     },
     {
       "name": "Regulation",
-      "count": 6
+      "count": 5
     }
   ],
   "regions": [
@@ -18,6 +18,26 @@
       "name": "Global",
       "count": 45,
       "articles": [
+        {
+          "title": "H&M Sells Stake in Textile Recycling Startup Syre Impact",
+          "source": "The Business of Fashion",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZm5TOWZmcEdYWlVvSjVkTEdXRkxYeDNRMEJSNE9iTTFjYjY0OUhiRkg1aWdOdms1MmdSLXJ4MVZ1eWwxZEpzY3AxWlRtSXBxQXRZc0NOVTY1NTZwS1RJMVdab2FhdzNPU0o5UUVqeEJjZ2p1MVlBd3pUQ2NyYjB6Q19UblFldGhUU3FBQkNWR0FLMW9VRGFVdDJGdk9ueXpIOFZJV0tBWmlYV0kydmhz?oc=5",
+          "published": "2026-12-21T14:36:52+00:00",
+          "image": "",
+          "snippet": "",
+          "region": "Global",
+          "industry": "Fashion"
+        },
+        {
+          "title": "On signs deals to bring textile-to-textile recycling to apparel",
+          "source": "Just Style",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ScG53VVNocFlyYnJCSjJqc21IaXF0Y3pZVWVoQ2MtNEdyUFByNVduUGppZHdPQzNWNk02N19Sc0tWTGxIUko5bFRhdlJyZG1Yb0V6LXRFcG5JX1d1TDJ0bHNIajBFNm01WGwyb3N3V09IRkd3ZEtSZ3FJZS0?oc=5",
+          "published": "2026-12-21T11:12:50+00:00",
+          "image": "",
+          "snippet": "",
+          "region": "Global",
+          "industry": "Fashion"
+        },
         {
           "title": "On the Line: Three Factory Fires in Five Days Leave Four Garment Workers Dead in India",
           "source": "WWD",
@@ -447,26 +467,6 @@
           "snippet": "",
           "region": "Global",
           "industry": "Fashion"
-        },
-        {
-          "title": "Circulose restarts textile recycling plant after two-year shutdown",
-          "source": "Apparel Insider",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNTJMQlJkR0xUdUlvWDhlREhIRkRzZXh1UjlsbGpnZnl4eHdQTl9XWEtrN004SG1WYl9xMG94bG1PV3NZR0tDWE5aYzcxT29LM2haQS1sbnBHNzFhMVlhbGItMk16SDhOSGlENGNCb25zMnM2a2ZUREhfYVJMRHlldXphQTFNOXdhaFZGZWgwSTZLSEtENUxMQXRR?oc=5",
-          "published": "2026-11-10T10:07:38+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "Global",
-          "industry": "Fashion"
-        },
-        {
-          "title": "EU abandons landmark Green Claims Directive",
-          "source": "Apparel Insider",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zMXlZd2hEOWhyY0V0ZWJyOHZ1QUVtSi1hSjVHanB3MXo2SWtxQWxCU0JONXZncWFHUy1QMUdjVTFnRElzdjlUMHUwNWxCbE5LMkNCSUdsQW1ORFNDN1F2Mk51czh3dG9RZzFuSmR0bHVSbHFQMHA3Yzhacw?oc=5",
-          "published": "2026-11-10T09:54:59+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "Global",
-          "industry": "Regulation"
         }
       ]
     },
