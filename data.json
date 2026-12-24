@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T17:48:15.660574+00:00",
-  "edition": "Evening edition",
+  "updated_at": "2026-12-24T02:58:18.183052+00:00",
+  "edition": "Morning edition",
   "total": 49,
   "sources": 12,
   "industries": [
@@ -23,6 +23,16 @@
           "source": "Just Style",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pRzM0Z1RFZFVDZEpCT093ZFlGOVN3RVNFa3FEN09VNFRQTGkxcGtaaEw1Wm9WTk15NEYxNEZCX092aHprNlI3MU5ubk1scGN6TUZBZktOeEQ2UWs2bV9mYk1xRHJSSEh4S2s0ZGNCbw?oc=5",
           "published": "2026-12-23T10:26:00+00:00",
+          "image": "",
+          "snippet": "",
+          "region": "Global",
+          "industry": "Fashion"
+        },
+        {
+          "title": "Year in Review: Denim Brands Raise the Bar for Recycled Cotton",
+          "source": "WWD",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaFJDTFNjX0tBR05QanU4b2NhWHZtM2Q1S21lTmFGWDlldFZyRko4b0M1aDRZWWlDcWg3aFdGZDlUcm9nY0ZIUngxZ253N0lJUV80MDVpMkRmU2pyUXZtOVJoVzNkeXoyenFkaDZ0SmFRSTJSZ1BJX01WTlY5aDNOOGtmN3RMTlVLZkltNmlib215U0U5N2c3ZlV4UQ?oc=5",
+          "published": "2026-12-22T14:00:28+00:00",
           "image": "",
           "snippet": "",
           "region": "Global",
@@ -453,16 +463,6 @@
           "source": "Ecotextile News",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU1ZSVUlTdmN6alhCQWNKaGduS25qZ0psRGttV1U0WDZZUUVMMEFyRmJWYXYwdDJJQXRkQ2liamRZcXZpMTRPa3BjQzhmTFF5Wm1mZzd3VUprdElsb2dfUXBXQnA5THR4dnJBZnJwalgwTzV6Z2xZV0FyRUFCbGtDNWpHTmI2Y2pNZG84RUVJVDFkYVc2aUlFNVgxaE1nQkM2SkVJdU5jYl82ZG5DYVItLVhR?oc=5",
           "published": "2026-11-16T17:11:06+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "Global",
-          "industry": "Fashion"
-        },
-        {
-          "title": "EU: 2.3m tonnes of textile waste generated in 2024",
-          "source": "Ecotextile News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbGhOV1hCT2UycDl0UnZNT2ZyeHhmOW9fa1FDeU1KcENzbERoREsxdFRvRGtDQ0xZbk5STHlfRHZSdUVDTzlDa3pDYy1nLWR3dGQ2aG5IREwxMG1sYk5DZWRqX3I3ZTBNVXBlVE42M3FCYXAxZE5qai04eHRVRnZKY2k5ZF9zZzlkaEZNS0UxNE1KYlNRNXgxZlVNUEY0QQ?oc=5",
-          "published": "2026-11-13T22:25:40+00:00",
           "image": "",
           "snippet": "",
           "region": "Global",
