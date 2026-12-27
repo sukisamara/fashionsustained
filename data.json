@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-27T02:04:01.076056+00:00",
-  "edition": "Morning edition",
-  "total": 49,
-  "sources": 12,
+  "updated_at": "2026-12-27T17:19:17.425235+00:00",
+  "edition": "Evening edition",
+  "total": 50,
+  "sources": 13,
   "industries": [
     {
       "name": "Fashion",
-      "count": 44
+      "count": 45
     },
     {
       "name": "Regulation",
@@ -472,8 +472,18 @@
     },
     {
       "name": "NAM",
-      "count": 2,
+      "count": 3,
       "articles": [
+        {
+          "title": "Informal Recovery Shapes India’s Textile Waste and Plastics Losses",
+          "source": "Bioengineer.org",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcUFPbHVCSXpqdExYT3RMUV9VUG5yc1ppNzhmbVZkZFp4S1FMZ0oyNnRxZnlDMkxmdWNWVm9iblBwTUw4NWI5RUlXZzlrcGNab2h6LXpXX0k4OXhNSXpoOTdZZzJSV2FOeTZxXzFPVXh6NGhZUVo4aXhoS2d3TnRLejZyOGhxMW1weGFRSGJyWmVPcTBN?oc=5",
+          "published": "2026-12-27T03:09:03+00:00",
+          "image": "",
+          "snippet": "",
+          "region": "NAM",
+          "industry": "Fashion"
+        },
         {
           "title": "North Carolina regional partners to build textile-to-textile recycling ecosystem",
           "source": "Specialty Fabrics Review",
