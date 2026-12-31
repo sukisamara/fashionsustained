@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31T03:14:06.032499+00:00",
-  "edition": "Morning edition",
-  "total": 50,
-  "sources": 13,
+  "updated_at": "2026-12-31T18:33:59.275478+00:00",
+  "edition": "Evening edition",
+  "total": 49,
+  "sources": 12,
   "industries": [
     {
       "name": "Fashion",
-      "count": 45
+      "count": 44
     },
     {
       "name": "Regulation",
@@ -472,7 +472,7 @@
     },
     {
       "name": "NAM",
-      "count": 3,
+      "count": 2,
       "articles": [
         {
           "title": "Informal Recovery Shapes India’s Textile Waste and Plastics Losses",
@@ -489,16 +489,6 @@
           "source": "Specialty Fabrics Review",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91emhlcFAxVFdidXp4OVFDMXZTWk1IMVJGdDhmNUJJNGhxTXBtQ0R4WG84MkdVeVQ4WGNMY01nejFpejl6SjMwakZaQlVJMTlPS192aWNLRQ?oc=5",
           "published": "2026-11-25T19:51:22+00:00",
-          "image": "",
-          "snippet": "",
-          "region": "NAM",
-          "industry": "Fashion"
-        },
-        {
-          "title": "Circular fashion: how to turn a compliance cost into value creation",
-          "source": "fashionunited.uk",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObTh2NEhGNmNFeVQ1YUJ5T3Z2YmQ3bHA3dlVlMzdxRTE0dUZ1QlR0VlpoMVlxZ1lYc3JtakdseWNIbFMyaGJyaHpBc2poejE0REJVQ1IyY2gzQkVxRTZkcS0walYwZ3Z0Q3ZrTkM3R183NkwxMDM3ZkdfanNBVU9BYVRrNGhIUmtRVnRNd0xMUGluSDFPVFhOanpQYXJFa2JLZUpSQ1FUeHdFeGdrVW5BdGZURXV5dXQ0MUxB?oc=5",
-          "published": "2026-10-02T07:05:35+00:00",
           "image": "",
           "snippet": "",
           "region": "NAM",
